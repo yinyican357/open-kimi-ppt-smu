@@ -1,0 +1,19 @@
+# 上海海事大学课堂版，参照《Agent应用设计与选型1》第 4、8、9、11、14 页
+profile: agent
+fonts: {ea: 微软雅黑, latin: Times New Roman}
+styles:
+  title: {fontSize: 24, color: '#002B74', bold: true, lineHeight: 1.0}
+  sub: {fontSize: 18, color: '#002B74', bold: true, lineHeight: 1.25}
+  body: {fontSize: 16, color: '#1A2230', bold: false, lineHeight: 1.25}
+  caption: {fontSize: 16, color: '#41566D', bold: false, lineHeight: 1.25}
+  footer: {fontSize: 12, color: '#768394', bold: false, lineHeight: 1.0}
+  dark: {fontSize: 16, color: '#FFFFFF', bold: false, lineHeight: 1.25}
+  cover: {fontSize: 40, color: '#FFFFFF', bold: true, lineHeight: 1.0}
+  subtitle: {fontSize: 18, color: '#FFFFFF', bold: true, lineHeight: 1.0}
+  meta: {fontSize: 16, color: '#002B74', bold: true, lineHeight: 1.0}
+  number: {fontSize: 18, color: '#2267A0', bold: true, lineHeight: 1.0}
+  header: {fontSize: 18, color: '#FFFFFF', bold: true, lineHeight: 1.10}
+  cell: {fontSize: 16, color: '#1A2230', bold: false, lineHeight: 1.12}
+  key: {fontSize: 16, color: '#002B74', bold: true, lineHeight: 1.12}
+palette: {panel: '#F3F5F8', rule: '#C3D3E4', header: '#002B74', alternate: '#EFF4FA'}
+progress: {enabled: true, runner: true, height: 4, color: '#002B74', track: '#E2E8F0', cover: false}
